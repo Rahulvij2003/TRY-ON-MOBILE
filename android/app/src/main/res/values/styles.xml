@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Light only, like the website. The cream background shows while the app starts. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/cream</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="enforceNavigationBarContrast">false</item>
+    </style>
+
+</resources>
